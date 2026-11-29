@@ -2,6 +2,81 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261129001818",
+   "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-11-28T16:31:38+00:00",
+   "first_seen": "2026-11-29T07:27:40.308278+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5386,
+     "fact": 0.4614
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0343,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261128222311",
+   "title": "プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか",
+   "bookmark_count": 155,
+   "bookmarked_at": "2026-11-28T13:28:32+00:00",
+   "first_seen": "2026-11-29T07:27:40.308278+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1004,
+     "fact": 0.8996
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0632,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261128192419",
+   "title": "中年オタクだが最近若い奴らへの憎しみが止まらない時がある",
+   "bookmark_count": 177,
+   "bookmarked_at": "2026-11-28T10:35:13+00:00",
+   "first_seen": "2026-11-28T20:01:49.144957+00:00",
+   "models": {},
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": null,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261128191832",
+   "title": "ジョンレノンが人種差別移民排斥の替え歌を歌い、はだしのゲンがチャンこ..",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-11-28T10:19:16+00:00",
+   "first_seen": "2026-11-29T20:31:26.181740+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.6542,
+     "fact": 0.3458
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0359,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261128094429",
    "title": "女が結婚相手を選ぶ基準は相対評価ではなく絶対評価",
    "bookmark_count": 76,
