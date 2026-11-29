@@ -2,6 +2,46 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261128094429",
+   "title": "女が結婚相手を選ぶ基準は相対評価ではなく絶対評価",
+   "bookmark_count": 76,
+   "bookmarked_at": "2026-11-28T00:47:07+00:00",
+   "first_seen": "2026-11-28T20:01:49.144957+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0877,
+     "fact": 0.9123
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0168,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261128093004",
+   "title": "ロシア「ウクライナのドローン攻撃の様子を撮影して投稿するのを禁止する」←逆効果だぞ (by ロシアの軍事ブロガー)",
+   "bookmark_count": 31,
+   "bookmarked_at": "2026-11-28T00:45:39+00:00",
+   "first_seen": "2026-11-28T07:48:46.333982+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1321,
+     "fact": 0.8679
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0138,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261128003123",
    "title": "フェミニストに裏切られた。",
    "bookmark_count": 54,
