@@ -2,6 +2,101 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261130004001",
+   "title": "昔のオタク界隈は奇跡だった",
+   "bookmark_count": 38,
+   "bookmarked_at": "2026-11-30T01:44:16+00:00",
+   "first_seen": "2026-12-01T02:03:07.054096+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0412,
+     "fact": 0.9588
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0431,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261129235911",
+   "title": "ロシア大本営発表は格が違った　　ウクライナに存在したであろう約15000両の戦車装甲車に対しロシア国防省は戦車とその他の戦闘用装甲車両31811両を撃破と発表している",
+   "bookmark_count": 96,
+   "bookmarked_at": "2026-11-30T00:55:49+00:00",
+   "first_seen": "2026-12-01T02:03:07.054096+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.8515,
+     "fact": 0.1485
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0194,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261130092318",
+   "title": "じゃあAED男性店長の正解って何だったの？？？？",
+   "bookmark_count": 248,
+   "bookmarked_at": "2026-11-30T00:23:48+00:00",
+   "first_seen": "2026-12-01T02:03:07.054096+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3924,
+     "fact": 0.6076
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.1503,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261130090856",
+   "title": "ロシアの屈辱",
+   "bookmark_count": 73,
+   "bookmarked_at": "2026-11-30T00:09:54+00:00",
+   "first_seen": "2026-12-01T02:03:07.054096+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.4497,
+     "fact": 0.5503
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0144,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261130082726",
+   "title": "Not Found",
+   "bookmark_count": 42,
+   "bookmarked_at": "2026-11-29T23:40:07+00:00",
+   "first_seen": "2026-11-30T08:22:30.308029+00:00",
+   "models": {},
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": null,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261129122539",
    "title": "プレミアムライトノベル冒頭の添削について、プロ小説家としての意見",
    "bookmark_count": 45,
@@ -1748,6 +1843,26 @@
     }
    ],
    "suspicion": 0.031545741324921134
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261126214551",
+   "title": "ギアを上げる",
+   "bookmark_count": 35,
+   "bookmarked_at": "2026-11-29T01:21:36+00:00",
+   "first_seen": "2026-12-01T02:03:07.054096+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3216,
+     "fact": 0.6784
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0322,
+   "comments": [],
+   "suspicion": null
   },
   {
    "url": "https://anond.hatelabo.jp/20261129100138",
