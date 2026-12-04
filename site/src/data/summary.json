@@ -2,6 +2,1587 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261203154717",
+   "title": "トランスジェンダリズムは究極のミソジニー",
+   "bookmark_count": 31,
+   "bookmarked_at": "2026-12-03T06:57:51+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1834,
+     "fact": 0.8166
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0156,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261203135223",
+   "title": "世界一かっこいい科学用語",
+   "bookmark_count": 195,
+   "bookmarked_at": "2026-12-03T06:56:28+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.7332,
+     "fact": 0.2668
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0517,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261203141652",
+   "title": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
+   "bookmark_count": 149,
+   "bookmarked_at": "2026-12-03T05:26:35+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5862,
+     "fact": 0.4138
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0401,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261203104442",
+   "title": "20代既婚女性だけど十分狂ってるよ",
+   "bookmark_count": 212,
+   "bookmarked_at": "2026-12-03T01:54:06+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0178,
+     "fact": 0.9822
+    }
+   },
+   "crowd": {
+    "fiction": 0.02857142857142857,
+    "fact": 0.9714285714285714
+   },
+   "mentions": 70,
+   "comment_count": 119,
+   "gap": 0.010771428571428557,
+   "narrative": 0.9646,
+   "comments": [
+    {
+     "user": "chabooooo",
+     "label": "none",
+     "score": 0.5604
+    },
+    {
+     "user": "hituzinosanpo",
+     "label": "fact",
+     "score": 0.8431
+    },
+    {
+     "user": "weathercook",
+     "label": "fact",
+     "score": 0.7692
+    },
+    {
+     "user": "ckis",
+     "label": "fact",
+     "score": 0.8123
+    },
+    {
+     "user": "poko78",
+     "label": "fact",
+     "score": 0.4817
+    },
+    {
+     "user": "Hidemonster",
+     "label": "fact",
+     "score": 0.8205
+    },
+    {
+     "user": "redundancy",
+     "label": "none",
+     "score": 0.4773
+    },
+    {
+     "user": "no-cool",
+     "label": "none",
+     "score": 0.5558
+    },
+    {
+     "user": "nekonyantaro",
+     "label": "none",
+     "score": 0.6185
+    },
+    {
+     "user": "kobito19",
+     "label": "none",
+     "score": 0.6092
+    },
+    {
+     "user": "Yuruku_Tekito",
+     "label": "fact",
+     "score": 0.6885
+    },
+    {
+     "user": "hevohevo",
+     "label": "none",
+     "score": 0.5224
+    },
+    {
+     "user": "romsentan",
+     "label": "none",
+     "score": 0.5566
+    },
+    {
+     "user": "hajimaritoowarini",
+     "label": "none",
+     "score": 0.7337
+    },
+    {
+     "user": "nowa_s",
+     "label": "fact",
+     "score": 0.8499
+    },
+    {
+     "user": "CelestialSpher5",
+     "label": "none",
+     "score": 0.592
+    },
+    {
+     "user": "irimodi",
+     "label": "fact",
+     "score": 0.83
+    },
+    {
+     "user": "ET777",
+     "label": "none",
+     "score": 0.5233
+    },
+    {
+     "user": "RXRHsZcJ6xnGXZR8TEZA6hAxzRd3mkD",
+     "label": "fact",
+     "score": 0.4613
+    },
+    {
+     "user": "andonut146",
+     "label": "fact",
+     "score": 0.6506
+    },
+    {
+     "user": "sasagin",
+     "label": "none",
+     "score": 0.7481
+    },
+    {
+     "user": "Sigma",
+     "label": "fact",
+     "score": 0.4818
+    },
+    {
+     "user": "RIP-1202",
+     "label": "none",
+     "score": 0.7253
+    },
+    {
+     "user": "gamecome",
+     "label": "none",
+     "score": 0.5056
+    },
+    {
+     "user": "c_shiika",
+     "label": "fiction",
+     "score": 0.4247
+    },
+    {
+     "user": "awkad",
+     "label": "fact",
+     "score": 0.5865
+    },
+    {
+     "user": "jamg",
+     "label": "none",
+     "score": 0.5166
+    },
+    {
+     "user": "Domino-R",
+     "label": "fact",
+     "score": 0.7256
+    },
+    {
+     "user": "longislong",
+     "label": "fact",
+     "score": 0.6389
+    },
+    {
+     "user": "miulunch",
+     "label": "fact",
+     "score": 0.8038
+    },
+    {
+     "user": "megane1972",
+     "label": "none",
+     "score": 0.643
+    },
+    {
+     "user": "mizukemuri",
+     "label": "fact",
+     "score": 0.7896
+    },
+    {
+     "user": "psne",
+     "label": "fact",
+     "score": 0.5986
+    },
+    {
+     "user": "kaminashiko",
+     "label": "fact",
+     "score": 0.6335
+    },
+    {
+     "user": "atsushieno",
+     "label": "none",
+     "score": 0.5754
+    },
+    {
+     "user": "htnmiki",
+     "label": "none",
+     "score": 0.5202
+    },
+    {
+     "user": "shikiarai",
+     "label": "none",
+     "score": 0.5765
+    },
+    {
+     "user": "hatechan09",
+     "label": "none",
+     "score": 0.6643
+    },
+    {
+     "user": "kobu_tan",
+     "label": "fact",
+     "score": 0.5666
+    },
+    {
+     "user": "hammondb3",
+     "label": "none",
+     "score": 0.5479
+    },
+    {
+     "user": "ywdc",
+     "label": "fact",
+     "score": 0.6856
+    },
+    {
+     "user": "FreeCatWork",
+     "label": "fact",
+     "score": 0.6761
+    },
+    {
+     "user": "y-pak",
+     "label": "fact",
+     "score": 0.5987
+    },
+    {
+     "user": "heaco65",
+     "label": "none",
+     "score": 0.4925
+    },
+    {
+     "user": "morimori_68",
+     "label": "fact",
+     "score": 0.643
+    },
+    {
+     "user": "aosiro",
+     "label": "fact",
+     "score": 0.5529
+    },
+    {
+     "user": "pptppc2",
+     "label": "fact",
+     "score": 0.5877
+    },
+    {
+     "user": "hiduki001",
+     "label": "fact",
+     "score": 0.6712
+    },
+    {
+     "user": "leiopathes",
+     "label": "none",
+     "score": 0.5222
+    },
+    {
+     "user": "mamiske",
+     "label": "fact",
+     "score": 0.4983
+    },
+    {
+     "user": "circled",
+     "label": "fact",
+     "score": 0.495
+    },
+    {
+     "user": "differential",
+     "label": "fact",
+     "score": 0.7369
+    },
+    {
+     "user": "Cichla",
+     "label": "fact",
+     "score": 0.6802
+    },
+    {
+     "user": "srgy",
+     "label": "none",
+     "score": 0.5137
+    },
+    {
+     "user": "tym1101",
+     "label": "none",
+     "score": 0.5476
+    },
+    {
+     "user": "y_as",
+     "label": "none",
+     "score": 0.4644
+    },
+    {
+     "user": "moxtaka",
+     "label": "none",
+     "score": 0.6343
+    },
+    {
+     "user": "kubodee",
+     "label": "fact",
+     "score": 0.5341
+    },
+    {
+     "user": "Goldenduck",
+     "label": "none",
+     "score": 0.4584
+    },
+    {
+     "user": "d346prt",
+     "label": "none",
+     "score": 0.6207
+    },
+    {
+     "user": "rain-tree",
+     "label": "fact",
+     "score": 0.8067
+    },
+    {
+     "user": "knok",
+     "label": "fact",
+     "score": 0.5042
+    },
+    {
+     "user": "lady_joker",
+     "label": "fact",
+     "score": 0.5753
+    },
+    {
+     "user": "iroha2_hohe",
+     "label": "fact",
+     "score": 0.5262
+    },
+    {
+     "user": "yo2012",
+     "label": "fact",
+     "score": 0.6721
+    },
+    {
+     "user": "udofukui",
+     "label": "fact",
+     "score": 0.4853
+    },
+    {
+     "user": "cl-gaku",
+     "label": "none",
+     "score": 0.468
+    },
+    {
+     "user": "dounasatta",
+     "label": "none",
+     "score": 0.5126
+    },
+    {
+     "user": "hatahata_chan",
+     "label": "fact",
+     "score": 0.6704
+    },
+    {
+     "user": "karry_0105",
+     "label": "fact",
+     "score": 0.4842
+    },
+    {
+     "user": "dekasasaki",
+     "label": "none",
+     "score": 0.581
+    },
+    {
+     "user": "kyoai",
+     "label": "none",
+     "score": 0.4812
+    },
+    {
+     "user": "timetosay",
+     "label": "fact",
+     "score": 0.6588
+    },
+    {
+     "user": "soramimi_cake",
+     "label": "fact",
+     "score": 0.6069
+    },
+    {
+     "user": "gonai",
+     "label": "none",
+     "score": 0.5393
+    },
+    {
+     "user": "hatfatcat",
+     "label": "none",
+     "score": 0.552
+    },
+    {
+     "user": "tomoya_edw",
+     "label": "fact",
+     "score": 0.716
+    },
+    {
+     "user": "lifeisadog",
+     "label": "none",
+     "score": 0.4746
+    },
+    {
+     "user": "ninjaripaipan",
+     "label": "none",
+     "score": 0.5268
+    },
+    {
+     "user": "perfectspell",
+     "label": "none",
+     "score": 0.632
+    },
+    {
+     "user": "sotonohitokun",
+     "label": "none",
+     "score": 0.617
+    },
+    {
+     "user": "h22_Funny_Bunny",
+     "label": "fact",
+     "score": 0.6065
+    },
+    {
+     "user": "pswdwsrt",
+     "label": "fact",
+     "score": 0.5415
+    },
+    {
+     "user": "tpircs",
+     "label": "fact",
+     "score": 0.5764
+    },
+    {
+     "user": "Iridium",
+     "label": "fact",
+     "score": 0.5162
+    },
+    {
+     "user": "VbPtixmhWB",
+     "label": "none",
+     "score": 0.4931
+    },
+    {
+     "user": "ykktie",
+     "label": "none",
+     "score": 0.5435
+    },
+    {
+     "user": "sin4xe1",
+     "label": "none",
+     "score": 0.4592
+    },
+    {
+     "user": "sionsou",
+     "label": "none",
+     "score": 0.6564
+    },
+    {
+     "user": "kumpote",
+     "label": "none",
+     "score": 0.6389
+    },
+    {
+     "user": "kappa99999",
+     "label": "none",
+     "score": 0.6803
+    },
+    {
+     "user": "s17er",
+     "label": "fact",
+     "score": 0.7356
+    },
+    {
+     "user": "akghuaiooajt",
+     "label": "fiction",
+     "score": 0.5167
+    },
+    {
+     "user": "ys0000",
+     "label": "fact",
+     "score": 0.5241
+    },
+    {
+     "user": "vabo-space",
+     "label": "fact",
+     "score": 0.7727
+    },
+    {
+     "user": "favoriteonline",
+     "label": "fact",
+     "score": 0.5969
+    },
+    {
+     "user": "cream163",
+     "label": "fact",
+     "score": 0.6509
+    },
+    {
+     "user": "ku-kai27",
+     "label": "fact",
+     "score": 0.6404
+    },
+    {
+     "user": "eos2323",
+     "label": "fact",
+     "score": 0.6135
+    },
+    {
+     "user": "donovantree",
+     "label": "fact",
+     "score": 0.8194
+    },
+    {
+     "user": "hazel_pluto",
+     "label": "none",
+     "score": 0.4917
+    },
+    {
+     "user": "shoh8",
+     "label": "fact",
+     "score": 0.4912
+    },
+    {
+     "user": "shiro-coumarin",
+     "label": "fact",
+     "score": 0.7821
+    },
+    {
+     "user": "rlight",
+     "label": "fact",
+     "score": 0.5876
+    },
+    {
+     "user": "scavenger-folk99",
+     "label": "fact",
+     "score": 0.5417
+    },
+    {
+     "user": "firststar_hateno",
+     "label": "fact",
+     "score": 0.8984
+    },
+    {
+     "user": "iinalabkojocho",
+     "label": "fact",
+     "score": 0.6347
+    },
+    {
+     "user": "yoshitsugumi",
+     "label": "fact",
+     "score": 0.7385
+    },
+    {
+     "user": "naoki_ng08",
+     "label": "fact",
+     "score": 0.7573
+    },
+    {
+     "user": "ejaculation",
+     "label": "fact",
+     "score": 0.5344
+    },
+    {
+     "user": "uniR",
+     "label": "none",
+     "score": 0.5676
+    },
+    {
+     "user": "andvert",
+     "label": "fact",
+     "score": 0.5939
+    },
+    {
+     "user": "InvisibleStar",
+     "label": "none",
+     "score": 0.5595
+    },
+    {
+     "user": "atlas_estrela",
+     "label": "fact",
+     "score": 0.4763
+    },
+    {
+     "user": "morita_non",
+     "label": "none",
+     "score": 0.5591
+    },
+    {
+     "user": "homarara",
+     "label": "fact",
+     "score": 0.6846
+    },
+    {
+     "user": "wdnsdy",
+     "label": "fact",
+     "score": 0.4896
+    },
+    {
+     "user": "ffrog",
+     "label": "none",
+     "score": 0.6298
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.7308
+    }
+   ],
+   "suspicion": 0.01680672268907563
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261203073031",
+   "title": "研究不正を推奨する研究倫理の研修",
+   "bookmark_count": 56,
+   "bookmarked_at": "2026-12-02T22:31:53+00:00",
+   "first_seen": "2026-12-03T07:20:28.649026+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0324,
+     "fact": 0.9676
+    }
+   },
+   "crowd": {
+    "fiction": 0.25,
+    "fact": 0.75
+   },
+   "mentions": 16,
+   "comment_count": 42,
+   "gap": 0.21760000000000002,
+   "narrative": 0.9209,
+   "comments": [
+    {
+     "user": "akashi735",
+     "label": "fact",
+     "score": 0.5166
+    },
+    {
+     "user": "smeg",
+     "label": "none",
+     "score": 0.6364
+    },
+    {
+     "user": "outalaw",
+     "label": "none",
+     "score": 0.5374
+    },
+    {
+     "user": "Hiro_macchan",
+     "label": "none",
+     "score": 0.582
+    },
+    {
+     "user": "lamellar3404",
+     "label": "fact",
+     "score": 0.541
+    },
+    {
+     "user": "Diomedeidae",
+     "label": "none",
+     "score": 0.469
+    },
+    {
+     "user": "mobanama",
+     "label": "fiction",
+     "score": 0.4483
+    },
+    {
+     "user": "ka-ka_xyz",
+     "label": "none",
+     "score": 0.4508
+    },
+    {
+     "user": "Ad2Jo",
+     "label": "none",
+     "score": 0.4964
+    },
+    {
+     "user": "booobooo",
+     "label": "none",
+     "score": 0.5571
+    },
+    {
+     "user": "nekoluna",
+     "label": "fact",
+     "score": 0.472
+    },
+    {
+     "user": "hz75hz",
+     "label": "none",
+     "score": 0.3783
+    },
+    {
+     "user": "napsucks",
+     "label": "none",
+     "score": 0.5072
+    },
+    {
+     "user": "nosem",
+     "label": "fact",
+     "score": 0.5743
+    },
+    {
+     "user": "lilicarium",
+     "label": "fiction",
+     "score": 0.5287
+    },
+    {
+     "user": "ttrr",
+     "label": "none",
+     "score": 0.4633
+    },
+    {
+     "user": "y-pak",
+     "label": "fact",
+     "score": 0.4286
+    },
+    {
+     "user": "dot",
+     "label": "none",
+     "score": 0.5603
+    },
+    {
+     "user": "njamota",
+     "label": "none",
+     "score": 0.4512
+    },
+    {
+     "user": "ethyl_acetate_h",
+     "label": "fact",
+     "score": 0.5073
+    },
+    {
+     "user": "agrisearch",
+     "label": "fiction",
+     "score": 0.7629
+    },
+    {
+     "user": "mujisoshina",
+     "label": "fact",
+     "score": 0.6669
+    },
+    {
+     "user": "SundayIsEveryday",
+     "label": "none",
+     "score": 0.5133
+    },
+    {
+     "user": "Yaly",
+     "label": "none",
+     "score": 0.4013
+    },
+    {
+     "user": "TakamoriTarou",
+     "label": "none",
+     "score": 0.4135
+    },
+    {
+     "user": "bros_tama",
+     "label": "none",
+     "score": 0.4295
+    },
+    {
+     "user": "kowa",
+     "label": "none",
+     "score": 0.355
+    },
+    {
+     "user": "deep_one",
+     "label": "none",
+     "score": 0.6437
+    },
+    {
+     "user": "croissant2003",
+     "label": "fact",
+     "score": 0.4339
+    },
+    {
+     "user": "BoiledEgg",
+     "label": "none",
+     "score": 0.406
+    },
+    {
+     "user": "hevohevo",
+     "label": "none",
+     "score": 0.6714
+    },
+    {
+     "user": "WinterMute",
+     "label": "fact",
+     "score": 0.4954
+    },
+    {
+     "user": "short13",
+     "label": "none",
+     "score": 0.4852
+    },
+    {
+     "user": "yujimi-daifuku-2222",
+     "label": "none",
+     "score": 0.6071
+    },
+    {
+     "user": "nWY2RhxQPXKQloX3z",
+     "label": "fact",
+     "score": 0.5494
+    },
+    {
+     "user": "morgen3ed",
+     "label": "none",
+     "score": 0.6491
+    },
+    {
+     "user": "augsUK",
+     "label": "fact",
+     "score": 0.4744
+    },
+    {
+     "user": "mIkw",
+     "label": "none",
+     "score": 0.6109
+    },
+    {
+     "user": "Akech_ergo",
+     "label": "none",
+     "score": 0.5205
+    },
+    {
+     "user": "nankichi",
+     "label": "fact",
+     "score": 0.5563
+    },
+    {
+     "user": "frothmouth",
+     "label": "none",
+     "score": 0.4685
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fiction",
+     "score": 0.5091
+    }
+   ],
+   "suspicion": 0.09523809523809523
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202234220",
+   "title": "おいなりさん旨い きつねうどん旨い もち巾着旨い",
+   "bookmark_count": 38,
+   "bookmarked_at": "2026-12-02T22:08:29+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0743,
+     "fact": 0.9257
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 12,
+   "comment_count": 22,
+   "gap": 0.07430000000000002,
+   "narrative": 0.8342,
+   "comments": [
+    {
+     "user": "kkobayashi",
+     "label": "fact",
+     "score": 0.6601
+    },
+    {
+     "user": "world193",
+     "label": "fact",
+     "score": 0.6118
+    },
+    {
+     "user": "kazyee",
+     "label": "fact",
+     "score": 0.6362
+    },
+    {
+     "user": "mugi-yama",
+     "label": "fact",
+     "score": 0.6936
+    },
+    {
+     "user": "hidari_kiki",
+     "label": "none",
+     "score": 0.4849
+    },
+    {
+     "user": "kazoo_oo",
+     "label": "fact",
+     "score": 0.6343
+    },
+    {
+     "user": "saikorohausu",
+     "label": "fact",
+     "score": 0.6151
+    },
+    {
+     "user": "rickt",
+     "label": "none",
+     "score": 0.5355
+    },
+    {
+     "user": "honeybe",
+     "label": "none",
+     "score": 0.5673
+    },
+    {
+     "user": "tzk2106",
+     "label": "fact",
+     "score": 0.626
+    },
+    {
+     "user": "ackey1973",
+     "label": "none",
+     "score": 0.5773
+    },
+    {
+     "user": "ayumun",
+     "label": "none",
+     "score": 0.4764
+    },
+    {
+     "user": "tribird",
+     "label": "none",
+     "score": 0.4884
+    },
+    {
+     "user": "idenizi",
+     "label": "fact",
+     "score": 0.4588
+    },
+    {
+     "user": "mosimosihtnsan",
+     "label": "fact",
+     "score": 0.6102
+    },
+    {
+     "user": "gcyn",
+     "label": "fact",
+     "score": 0.6871
+    },
+    {
+     "user": "akutsu-koumi",
+     "label": "none",
+     "score": 0.4831
+    },
+    {
+     "user": "bokmal",
+     "label": "fact",
+     "score": 0.5151
+    },
+    {
+     "user": "hatesas",
+     "label": "none",
+     "score": 0.5119
+    },
+    {
+     "user": "ultrabox",
+     "label": "none",
+     "score": 0.6139
+    },
+    {
+     "user": "c_shiika",
+     "label": "none",
+     "score": 0.5318
+    },
+    {
+     "user": "madooka",
+     "label": "fact",
+     "score": 0.7301
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202220543",
+   "title": "クリスタ3Dの進化で無個性になる漫画家たち",
+   "bookmark_count": 42,
+   "bookmarked_at": "2026-12-02T13:06:49+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0223,
+     "fact": 0.9777
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.161,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202213400",
+   "title": "結局ブルーハワイって何味なん？",
+   "bookmark_count": 102,
+   "bookmarked_at": "2026-12-02T12:39:53+00:00",
+   "first_seen": "2026-12-03T07:20:28.649026+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0309,
+     "fact": 0.9691
+    }
+   },
+   "crowd": {
+    "fiction": 0.05,
+    "fact": 0.95
+   },
+   "mentions": 20,
+   "comment_count": 86,
+   "gap": 0.019100000000000006,
+   "narrative": 0.9522,
+   "comments": [
+    {
+     "user": "gui1",
+     "label": "none",
+     "score": 0.481
+    },
+    {
+     "user": "neko_no_muzzle",
+     "label": "none",
+     "score": 0.5435
+    },
+    {
+     "user": "kijtra",
+     "label": "none",
+     "score": 0.7739
+    },
+    {
+     "user": "xufeiknm",
+     "label": "none",
+     "score": 0.4923
+    },
+    {
+     "user": "nekojarashi2",
+     "label": "none",
+     "score": 0.7825
+    },
+    {
+     "user": "advancive61",
+     "label": "none",
+     "score": 0.7171
+    },
+    {
+     "user": "wal0314",
+     "label": "none",
+     "score": 0.6574
+    },
+    {
+     "user": "mame_3",
+     "label": "none",
+     "score": 0.6522
+    },
+    {
+     "user": "akahmys",
+     "label": "none",
+     "score": 0.5103
+    },
+    {
+     "user": "bokekasuboke",
+     "label": "none",
+     "score": 0.7744
+    },
+    {
+     "user": "koujisasamiya",
+     "label": "none",
+     "score": 0.6187
+    },
+    {
+     "user": "wakuwakutankentai",
+     "label": "none",
+     "score": 0.5293
+    },
+    {
+     "user": "a842",
+     "label": "none",
+     "score": 0.7487
+    },
+    {
+     "user": "nin_nikun",
+     "label": "none",
+     "score": 0.502
+    },
+    {
+     "user": "gooeyblob",
+     "label": "none",
+     "score": 0.7417
+    },
+    {
+     "user": "type99",
+     "label": "fiction",
+     "score": 0.8921
+    },
+    {
+     "user": "adliblogger",
+     "label": "none",
+     "score": 0.7238
+    },
+    {
+     "user": "sugachannel",
+     "label": "none",
+     "score": 0.4802
+    },
+    {
+     "user": "jacket12345",
+     "label": "none",
+     "score": 0.4809
+    },
+    {
+     "user": "Yuyuziro",
+     "label": "none",
+     "score": 0.6468
+    },
+    {
+     "user": "mellhine",
+     "label": "none",
+     "score": 0.7517
+    },
+    {
+     "user": "media56a",
+     "label": "fact",
+     "score": 0.5464
+    },
+    {
+     "user": "circled",
+     "label": "fact",
+     "score": 0.5614
+    },
+    {
+     "user": "praty559",
+     "label": "none",
+     "score": 0.6138
+    },
+    {
+     "user": "m7g6s",
+     "label": "none",
+     "score": 0.5351
+    },
+    {
+     "user": "unagy",
+     "label": "none",
+     "score": 0.6722
+    },
+    {
+     "user": "aminisi",
+     "label": "none",
+     "score": 0.5396
+    },
+    {
+     "user": "RXRHsZcJ6xnGXZR8TEZA6hAxzRd3mkD",
+     "label": "fact",
+     "score": 0.5767
+    },
+    {
+     "user": "piro-de-sky342",
+     "label": "none",
+     "score": 0.5184
+    },
+    {
+     "user": "iphone",
+     "label": "none",
+     "score": 0.6466
+    },
+    {
+     "user": "Shinwiki",
+     "label": "none",
+     "score": 0.5351
+    },
+    {
+     "user": "pribetch",
+     "label": "none",
+     "score": 0.4136
+    },
+    {
+     "user": "sukekyo",
+     "label": "none",
+     "score": 0.7796
+    },
+    {
+     "user": "toaruR",
+     "label": "none",
+     "score": 0.6428
+    },
+    {
+     "user": "hkdn",
+     "label": "none",
+     "score": 0.6865
+    },
+    {
+     "user": "mapiro",
+     "label": "fact",
+     "score": 0.5682
+    },
+    {
+     "user": "HindenburgAMEN",
+     "label": "fact",
+     "score": 0.4403
+    },
+    {
+     "user": "everybodyelse",
+     "label": "fact",
+     "score": 0.7234
+    },
+    {
+     "user": "rissack",
+     "label": "fact",
+     "score": 0.5501
+    },
+    {
+     "user": "takeishi",
+     "label": "none",
+     "score": 0.5312
+    },
+    {
+     "user": "g-25",
+     "label": "none",
+     "score": 0.7157
+    },
+    {
+     "user": "ans42",
+     "label": "none",
+     "score": 0.6363
+    },
+    {
+     "user": "jegog",
+     "label": "none",
+     "score": 0.787
+    },
+    {
+     "user": "sgo2",
+     "label": "none",
+     "score": 0.7976
+    },
+    {
+     "user": "sekiryo",
+     "label": "none",
+     "score": 0.5242
+    },
+    {
+     "user": "differential",
+     "label": "none",
+     "score": 0.6368
+    },
+    {
+     "user": "casm",
+     "label": "none",
+     "score": 0.4953
+    },
+    {
+     "user": "s17er",
+     "label": "fact",
+     "score": 0.6496
+    },
+    {
+     "user": "number917",
+     "label": "none",
+     "score": 0.4545
+    },
+    {
+     "user": "natu3kan",
+     "label": "none",
+     "score": 0.7252
+    },
+    {
+     "user": "yzkuma",
+     "label": "fact",
+     "score": 0.5593
+    },
+    {
+     "user": "UCs",
+     "label": "none",
+     "score": 0.6685
+    },
+    {
+     "user": "bijui",
+     "label": "none",
+     "score": 0.6211
+    },
+    {
+     "user": "saikorohausu",
+     "label": "none",
+     "score": 0.7688
+    },
+    {
+     "user": "takanagi1225",
+     "label": "fact",
+     "score": 0.5293
+    },
+    {
+     "user": "UKIBORI",
+     "label": "fact",
+     "score": 0.5455
+    },
+    {
+     "user": "dot",
+     "label": "none",
+     "score": 0.4927
+    },
+    {
+     "user": "kibitaki",
+     "label": "none",
+     "score": 0.5995
+    },
+    {
+     "user": "AKIMOTO",
+     "label": "fact",
+     "score": 0.689
+    },
+    {
+     "user": "nejipico",
+     "label": "none",
+     "score": 0.6582
+    },
+    {
+     "user": "mantax",
+     "label": "none",
+     "score": 0.6356
+    },
+    {
+     "user": "shidho",
+     "label": "fact",
+     "score": 0.6068
+    },
+    {
+     "user": "shira0211tama",
+     "label": "none",
+     "score": 0.5679
+    },
+    {
+     "user": "monacal",
+     "label": "none",
+     "score": 0.7338
+    },
+    {
+     "user": "knok",
+     "label": "none",
+     "score": 0.7815
+    },
+    {
+     "user": "A-NA",
+     "label": "none",
+     "score": 0.5582
+    },
+    {
+     "user": "fwb603",
+     "label": "none",
+     "score": 0.5989
+    },
+    {
+     "user": "yunotanoro",
+     "label": "none",
+     "score": 0.7611
+    },
+    {
+     "user": "Baybridge",
+     "label": "fact",
+     "score": 0.6859
+    },
+    {
+     "user": "s-wool",
+     "label": "fact",
+     "score": 0.6846
+    },
+    {
+     "user": "atashinotokoronikinasai",
+     "label": "fact",
+     "score": 0.4656
+    },
+    {
+     "user": "no-cool",
+     "label": "fact",
+     "score": 0.5974
+    },
+    {
+     "user": "pondelion232",
+     "label": "none",
+     "score": 0.6452
+    },
+    {
+     "user": "y-pak",
+     "label": "fact",
+     "score": 0.6437
+    },
+    {
+     "user": "hecaton55",
+     "label": "none",
+     "score": 0.7408
+    },
+    {
+     "user": "nomitori",
+     "label": "none",
+     "score": 0.7125
+    },
+    {
+     "user": "gcyn",
+     "label": "none",
+     "score": 0.5919
+    },
+    {
+     "user": "ROYGB",
+     "label": "none",
+     "score": 0.6711
+    },
+    {
+     "user": "centersky",
+     "label": "none",
+     "score": 0.5506
+    },
+    {
+     "user": "sunamandala",
+     "label": "none",
+     "score": 0.6474
+    },
+    {
+     "user": "htmikan",
+     "label": "none",
+     "score": 0.4951
+    },
+    {
+     "user": "deep_one",
+     "label": "none",
+     "score": 0.6267
+    },
+    {
+     "user": "kei_mi",
+     "label": "fact",
+     "score": 0.5839
+    },
+    {
+     "user": "PURINmotimoti",
+     "label": "none",
+     "score": 0.5813
+    },
+    {
+     "user": "matsuedon",
+     "label": "none",
+     "score": 0.5767
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "none",
+     "score": 0.5961
+    }
+   ],
+   "suspicion": 0.011627906976744186
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202173105",
+   "title": "はてなブックマークって代表作ないよね？",
+   "bookmark_count": 104,
+   "bookmarked_at": "2026-12-02T09:21:46+00:00",
+   "first_seen": "2026-12-03T07:20:28.649026+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.6496,
+     "fact": 0.3504
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0367,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20251031205548",
+   "title": "三大複数あるのかよ",
+   "bookmark_count": 213,
+   "bookmarked_at": "2026-12-02T09:11:54+00:00",
+   "first_seen": "2026-12-03T07:20:28.649026+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1399,
+     "fact": 0.8601
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0384,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202170747",
+   "title": "40代独身男性だけど、割と幸福な気がする",
+   "bookmark_count": 290,
+   "bookmarked_at": "2026-12-02T08:22:26+00:00",
+   "first_seen": "2026-12-03T07:20:28.649026+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0197,
+     "fact": 0.9803
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.1652,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261202123929",
    "title": "「もうお前、小説でいいよ」と思う漫画の特徴",
    "bookmark_count": 99,
@@ -304,6 +1885,46 @@
     }
    ],
    "suspicion": 0.019230769230769232
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261202101543",
+   "title": "全員が違う方向を見ている日本の原潜保有問題",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-02T01:19:17+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1255,
+     "fact": 0.8745
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0128,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261201200126",
+   "title": "これが日本のトップたちが考える政策なのか？って思うよね",
+   "bookmark_count": 33,
+   "bookmarked_at": "2026-12-01T11:07:08+00:00",
+   "first_seen": "2026-12-04T07:56:03.228504+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.4276,
+     "fact": 0.5724
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0196,
+   "comments": [],
+   "suspicion": null
   },
   {
    "url": "https://anond.hatelabo.jp/20261201192350",
