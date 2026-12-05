@@ -1931,6 +1931,26 @@
    "suspicion": 0.021220159151193633
   },
   {
+   "url": "https://anond.hatelabo.jp/20221030123834",
+   "title": "そういえば、アレキサンドリアの図書館って何でなくなったん？有益なもの..",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-03T16:15:34+00:00",
+   "first_seen": "2026-12-05T07:46:00.721605+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.4177,
+     "fact": 0.5823
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0169,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261203225346",
    "title": "睡眠時間を伸ばせばGDPが上がるけど睡眠時間伸ばすの無理では？",
    "bookmark_count": 93,
