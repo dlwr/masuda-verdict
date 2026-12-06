@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261205101751",
+   "title": "神様の問い合わせ窓口",
+   "bookmark_count": 64,
+   "bookmarked_at": "2026-12-05T01:18:48+00:00",
+   "first_seen": "2026-12-05T20:29:36.550302+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.9766,
+     "fact": 0.0234
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0273,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261204230314",
    "title": "婚活してわかった、俺は女が憎くて憎くて仕方がない。",
    "bookmark_count": 197,
