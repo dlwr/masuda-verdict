@@ -2,6 +2,280 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261205204918",
+   "title": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる",
+   "bookmark_count": 245,
+   "bookmarked_at": "2026-12-05T11:53:52+00:00",
+   "first_seen": "2026-12-06T07:32:58.077061+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3368,
+     "fact": 0.6632
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.3013,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261205201435",
+   "title": "地球を相続したんだが、居住者が100億人いる",
+   "bookmark_count": 102,
+   "bookmarked_at": "2026-12-05T11:15:48+00:00",
+   "first_seen": "2026-12-06T07:32:58.077061+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.9856,
+     "fact": 0.0144
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.1048,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261204200600",
+   "title": "氷河期世代が育っていないせいで、弊社の人材不足が深刻になっている",
+   "bookmark_count": 63,
+   "bookmarked_at": "2026-12-05T10:08:23+00:00",
+   "first_seen": "2026-12-06T07:32:58.077061+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5848,
+     "fact": 0.4152
+    }
+   },
+   "crowd": {
+    "fiction": 0.5652173913043478,
+    "fact": 0.43478260869565216
+   },
+   "mentions": 23,
+   "comment_count": 42,
+   "gap": 0.019582608695652176,
+   "narrative": 0.8689,
+   "comments": [
+    {
+     "user": "kagerou_ts",
+     "label": "none",
+     "score": 0.4778
+    },
+    {
+     "user": "studio_graph",
+     "label": "none",
+     "score": 0.535
+    },
+    {
+     "user": "hkj",
+     "label": "fiction",
+     "score": 0.7207
+    },
+    {
+     "user": "team_overtake2",
+     "label": "none",
+     "score": 0.3613
+    },
+    {
+     "user": "mienaikotori",
+     "label": "fiction",
+     "score": 0.5414
+    },
+    {
+     "user": "frkw2004",
+     "label": "fact",
+     "score": 0.5168
+    },
+    {
+     "user": "y_as",
+     "label": "fiction",
+     "score": 0.8261
+    },
+    {
+     "user": "mohno",
+     "label": "none",
+     "score": 0.7461
+    },
+    {
+     "user": "hecaton55",
+     "label": "fact",
+     "score": 0.5856
+    },
+    {
+     "user": "iphone",
+     "label": "none",
+     "score": 0.4579
+    },
+    {
+     "user": "dadapon",
+     "label": "fiction",
+     "score": 0.9359
+    },
+    {
+     "user": "rs-mt",
+     "label": "fiction",
+     "score": 0.7798
+    },
+    {
+     "user": "whoge",
+     "label": "fiction",
+     "score": 0.6026
+    },
+    {
+     "user": "ya--mada",
+     "label": "none",
+     "score": 0.5255
+    },
+    {
+     "user": "ROYGB",
+     "label": "none",
+     "score": 0.4807
+    },
+    {
+     "user": "aramaaaa",
+     "label": "fact",
+     "score": 0.6341
+    },
+    {
+     "user": "aoiyotsuba",
+     "label": "none",
+     "score": 0.4872
+    },
+    {
+     "user": "shepherdspurse",
+     "label": "none",
+     "score": 0.4494
+    },
+    {
+     "user": "timetosay",
+     "label": "fiction",
+     "score": 0.743
+    },
+    {
+     "user": "room661",
+     "label": "none",
+     "score": 0.696
+    },
+    {
+     "user": "ssfu",
+     "label": "fact",
+     "score": 0.4874
+    },
+    {
+     "user": "kiwamaru100",
+     "label": "fact",
+     "score": 0.6589
+    },
+    {
+     "user": "okemos",
+     "label": "fiction",
+     "score": 0.9023
+    },
+    {
+     "user": "osugi828",
+     "label": "none",
+     "score": 0.418
+    },
+    {
+     "user": "nadaredana",
+     "label": "none",
+     "score": 0.4455
+    },
+    {
+     "user": "Arturo_Ui",
+     "label": "fact",
+     "score": 0.669
+    },
+    {
+     "user": "by-king",
+     "label": "fact",
+     "score": 0.4352
+    },
+    {
+     "user": "nx7",
+     "label": "none",
+     "score": 0.4026
+    },
+    {
+     "user": "anmin7",
+     "label": "fact",
+     "score": 0.5796
+    },
+    {
+     "user": "firststar_hateno",
+     "label": "fact",
+     "score": 0.4937
+    },
+    {
+     "user": "ustam",
+     "label": "fact",
+     "score": 0.6592
+    },
+    {
+     "user": "jamg",
+     "label": "none",
+     "score": 0.4938
+    },
+    {
+     "user": "yodogawa-kahan",
+     "label": "none",
+     "score": 0.5463
+    },
+    {
+     "user": "nikutetu",
+     "label": "fiction",
+     "score": 0.5461
+    },
+    {
+     "user": "gamil",
+     "label": "fiction",
+     "score": 0.4824
+    },
+    {
+     "user": "maemuki",
+     "label": "none",
+     "score": 0.5167
+    },
+    {
+     "user": "Hige2323",
+     "label": "none",
+     "score": 0.6136
+    },
+    {
+     "user": "scavenger-folk99",
+     "label": "none",
+     "score": 0.4405
+    },
+    {
+     "user": "xf5467blueai",
+     "label": "none",
+     "score": 0.5577
+    },
+    {
+     "user": "daruism",
+     "label": "fiction",
+     "score": 0.6474
+    },
+    {
+     "user": "napsucks",
+     "label": "fiction",
+     "score": 0.8067
+    },
+    {
+     "user": "oO_TOJIMAME_Oo",
+     "label": "fiction",
+     "score": 0.6791
+    }
+   ],
+   "suspicion": 0.30952380952380953
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261205101751",
    "title": "神様の問い合わせ窓口",
    "bookmark_count": 64,
@@ -1616,6 +1890,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0174,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261204195427",
+   "title": "英仏の「会話記録」について、ロシアの新聞各紙でさえ予防線を張り巡らせ散らかしている件",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-04T10:59:06+00:00",
+   "first_seen": "2026-12-06T20:31:17.422004+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3766,
+     "fact": 0.6234
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0144,
    "comments": [],
    "suspicion": null
   },
