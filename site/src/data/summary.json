@@ -2,6 +2,41 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261206164212",
+   "title": "40代、最近2010年代前半のオタク作品を見て慟哭している",
+   "bookmark_count": 58,
+   "bookmarked_at": "2026-12-06T07:42:54+00:00",
+   "first_seen": "2026-12-06T20:31:17.422004+00:00",
+   "models": {},
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": null,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261206111221",
+   "title": "「心神喪失を無罪にする規定」について納得いかない人への説明方法",
+   "bookmark_count": 57,
+   "bookmarked_at": "2026-12-06T02:12:30+00:00",
+   "first_seen": "2026-12-06T07:32:58.077061+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0576,
+     "fact": 0.9424
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0748,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261205204918",
    "title": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる",
    "bookmark_count": 245,
