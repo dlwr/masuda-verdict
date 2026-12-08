@@ -2,6 +2,275 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261206174047",
+   "title": "実家との関係",
+   "bookmark_count": 57,
+   "bookmarked_at": "2026-12-06T08:41:18+00:00",
+   "first_seen": "2026-12-07T08:11:27.748420+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0103,
+     "fact": 0.9897
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 41,
+   "comment_count": 49,
+   "gap": 0.010299999999999988,
+   "narrative": 0.9699,
+   "comments": [
+    {
+     "user": "andonut146",
+     "label": "fact",
+     "score": 0.593
+    },
+    {
+     "user": "ipinkcat",
+     "label": "fact",
+     "score": 0.6654
+    },
+    {
+     "user": "estragon",
+     "label": "fact",
+     "score": 0.7138
+    },
+    {
+     "user": "magaso",
+     "label": "fact",
+     "score": 0.8131
+    },
+    {
+     "user": "dollarss",
+     "label": "fact",
+     "score": 0.7274
+    },
+    {
+     "user": "quietus",
+     "label": "fact",
+     "score": 0.7134
+    },
+    {
+     "user": "booobooo",
+     "label": "none",
+     "score": 0.485
+    },
+    {
+     "user": "listeningsuicidal",
+     "label": "none",
+     "score": 0.5101
+    },
+    {
+     "user": "akinyon1121",
+     "label": "fact",
+     "score": 0.5419
+    },
+    {
+     "user": "dot",
+     "label": "fact",
+     "score": 0.6525
+    },
+    {
+     "user": "mkotatsu",
+     "label": "fact",
+     "score": 0.6527
+    },
+    {
+     "user": "nisinouni",
+     "label": "fact",
+     "score": 0.7196
+    },
+    {
+     "user": "zubtz5grhc",
+     "label": "fact",
+     "score": 0.5467
+    },
+    {
+     "user": "tohokuaiki",
+     "label": "none",
+     "score": 0.6649
+    },
+    {
+     "user": "pptppc2",
+     "label": "fact",
+     "score": 0.8145
+    },
+    {
+     "user": "jerryb",
+     "label": "fact",
+     "score": 0.4919
+    },
+    {
+     "user": "send",
+     "label": "fact",
+     "score": 0.7532
+    },
+    {
+     "user": "ikanosuke",
+     "label": "fact",
+     "score": 0.7025
+    },
+    {
+     "user": "kanayo1993",
+     "label": "fact",
+     "score": 0.8531
+    },
+    {
+     "user": "hecaton55",
+     "label": "fact",
+     "score": 0.6323
+    },
+    {
+     "user": "ayumun",
+     "label": "fact",
+     "score": 0.7311
+    },
+    {
+     "user": "iasna",
+     "label": "fact",
+     "score": 0.6482
+    },
+    {
+     "user": "differential",
+     "label": "fact",
+     "score": 0.9149
+    },
+    {
+     "user": "hunglysheep1",
+     "label": "fact",
+     "score": 0.7748
+    },
+    {
+     "user": "camellow",
+     "label": "fact",
+     "score": 0.6489
+    },
+    {
+     "user": "aho_y",
+     "label": "fact",
+     "score": 0.8521
+    },
+    {
+     "user": "zaikabou",
+     "label": "none",
+     "score": 0.5425
+    },
+    {
+     "user": "M54it",
+     "label": "fact",
+     "score": 0.589
+    },
+    {
+     "user": "mujisoshina",
+     "label": "fact",
+     "score": 0.7703
+    },
+    {
+     "user": "htnmiki",
+     "label": "fact",
+     "score": 0.7139
+    },
+    {
+     "user": "sato0427",
+     "label": "none",
+     "score": 0.6034
+    },
+    {
+     "user": "rocoroco3310",
+     "label": "fact",
+     "score": 0.6912
+    },
+    {
+     "user": "anmin7",
+     "label": "none",
+     "score": 0.562
+    },
+    {
+     "user": "vlxst1224",
+     "label": "none",
+     "score": 0.6414
+    },
+    {
+     "user": "akiat",
+     "label": "fact",
+     "score": 0.6042
+    },
+    {
+     "user": "narukami",
+     "label": "fact",
+     "score": 0.5868
+    },
+    {
+     "user": "yukimurasama",
+     "label": "fact",
+     "score": 0.8605
+    },
+    {
+     "user": "bonnbonn1400",
+     "label": "fact",
+     "score": 0.8148
+    },
+    {
+     "user": "tori_toi",
+     "label": "fact",
+     "score": 0.7506
+    },
+    {
+     "user": "yu_uke",
+     "label": "fact",
+     "score": 0.5625
+    },
+    {
+     "user": "ROYGB",
+     "label": "none",
+     "score": 0.6125
+    },
+    {
+     "user": "sds-page",
+     "label": "fact",
+     "score": 0.5737
+    },
+    {
+     "user": "mawhata",
+     "label": "fact",
+     "score": 0.8312
+    },
+    {
+     "user": "takehikom",
+     "label": "fact",
+     "score": 0.8125
+    },
+    {
+     "user": "honeybe",
+     "label": "fact",
+     "score": 0.5838
+    },
+    {
+     "user": "iwiwtwy",
+     "label": "fact",
+     "score": 0.7306
+    },
+    {
+     "user": "Ayrtonism",
+     "label": "fact",
+     "score": 0.8782
+    },
+    {
+     "user": "Palantir",
+     "label": "fact",
+     "score": 0.9147
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.7157
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261206164212",
    "title": "40代、最近2010年代前半のオタク作品を見て慟哭している",
    "bookmark_count": 58,
