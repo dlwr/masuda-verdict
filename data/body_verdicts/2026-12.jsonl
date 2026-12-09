@@ -49,3 +49,8 @@
 {"url": "https://anond.hatelabo.jp/20261207042155", "model": "clef", "probs": {"fiction": 0.6989, "fact": 0.3011}}
 {"url": "https://anond.hatelabo.jp/20261207120433", "model": "clef", "probs": {"fiction": 0.0285, "fact": 0.9715}}
 {"url": "https://anond.hatelabo.jp/20261206051029", "model": "clef", "probs": {"fiction": 0.1597, "fact": 0.8403}}
+{"url": "https://anond.hatelabo.jp/20261208184359", "model": "clef", "probs": {"fiction": 0.271, "fact": 0.729}}
+{"url": "https://anond.hatelabo.jp/20261208122651", "model": "clef", "probs": {"fiction": 0.0194, "fact": 0.9806}}
+{"url": "https://anond.hatelabo.jp/20261208112433", "model": "clef", "probs": {"fiction": 0.169, "fact": 0.831}}
+{"url": "https://anond.hatelabo.jp/20261208110150", "model": "clef", "probs": {"fiction": 0.1102, "fact": 0.8898}}
+{"url": "https://anond.hatelabo.jp/20261207084053", "model": "clef", "probs": {"fiction": 0.0667, "fact": 0.9333}}
