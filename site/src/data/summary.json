@@ -22,6 +22,26 @@
    "suspicion": null
   },
   {
+   "url": "https://anond.hatelabo.jp/20261208140937",
+   "title": "陸自の私的訓練で死者が出たってニュースあるけど、はてなにそれっぽい過去記事あって戦慄した",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-08T05:46:16+00:00",
+   "first_seen": "2026-12-10T03:01:27.316458+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1573,
+     "fact": 0.8427
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0674,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261208122651",
    "title": "皆どうやってはてなブックマークに来たか覚えてる？",
    "bookmark_count": 221,
