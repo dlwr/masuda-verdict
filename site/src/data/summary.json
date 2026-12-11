@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261210192210",
+   "title": "スターリンの生涯を幼少期から順番に追ってみたんだけど、完全にダークファンタジーの魔王誕生譚なんだよな",
+   "bookmark_count": 216,
+   "bookmarked_at": "2026-12-10T10:22:51+00:00",
+   "first_seen": "2026-12-11T15:06:12.278211+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.578,
+     "fact": 0.422
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0223,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261210013218",
    "title": "にゃるら氏のDiscord鯖の件",
    "bookmark_count": 110,
@@ -364,6 +384,26 @@
     }
    ],
    "suspicion": 0.0
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261209220214",
+   "title": "例の増田はなぜ文章の内容だけで判別できるのか",
+   "bookmark_count": 32,
+   "bookmarked_at": "2026-12-09T13:10:22+00:00",
+   "first_seen": "2026-12-11T15:06:12.278211+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5397,
+     "fact": 0.4603
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0474,
+   "comments": [],
+   "suspicion": null
   },
   {
    "url": "https://anond.hatelabo.jp/20261209171759",
