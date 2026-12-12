@@ -2,6 +2,220 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261211180415",
+   "title": "自衛隊の私的訓練の画像・・・・",
+   "bookmark_count": 75,
+   "bookmarked_at": "2026-12-11T09:04:27+00:00",
+   "first_seen": "2026-12-12T09:34:44.092597+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.8295,
+     "fact": 0.1705
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0151,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261211143844",
+   "title": "辺野古の件で女子高生の命が奪われた事件で共産党が活動家がサヨクが同志..",
+   "bookmark_count": 33,
+   "bookmarked_at": "2026-12-11T05:54:41+00:00",
+   "first_seen": "2026-12-12T09:34:44.092597+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1401,
+     "fact": 0.8599
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0136,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261211105439",
+   "title": "ロシア人が戦場の実態や自国軍の状況を理解できないことは、ウクライナの最大の戦略的優位性の一つだ。",
+   "bookmark_count": 62,
+   "bookmarked_at": "2026-12-11T02:01:11+00:00",
+   "first_seen": "2026-12-11T15:06:12.278211+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.2527,
+     "fact": 0.7473
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0136,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261211094822",
+   "title": "JTCでAIミートプロキシやってるが、そろそろ限界が近づいてきた",
+   "bookmark_count": 35,
+   "bookmarked_at": "2026-12-11T01:00:17+00:00",
+   "first_seen": "2026-12-11T15:06:12.278211+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.065,
+     "fact": 0.935
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 15,
+   "comment_count": 18,
+   "gap": 0.06499999999999997,
+   "narrative": 0.9416,
+   "comments": [
+    {
+     "user": "sippo_des",
+     "label": "fact",
+     "score": 0.6619
+    },
+    {
+     "user": "nanoha3",
+     "label": "fact",
+     "score": 0.6236
+    },
+    {
+     "user": "shachi1228",
+     "label": "fact",
+     "score": 0.6976
+    },
+    {
+     "user": "jassmaz",
+     "label": "fact",
+     "score": 0.6866
+    },
+    {
+     "user": "arajin",
+     "label": "none",
+     "score": 0.5347
+    },
+    {
+     "user": "point2000",
+     "label": "fact",
+     "score": 0.8733
+    },
+    {
+     "user": "o108minmin",
+     "label": "fact",
+     "score": 0.5883
+    },
+    {
+     "user": "toro-chan",
+     "label": "none",
+     "score": 0.6026
+    },
+    {
+     "user": "sou0509",
+     "label": "fact",
+     "score": 0.6899
+    },
+    {
+     "user": "ee83jaige",
+     "label": "fact",
+     "score": 0.4827
+    },
+    {
+     "user": "cinq_na",
+     "label": "fact",
+     "score": 0.717
+    },
+    {
+     "user": "kei_1010",
+     "label": "fact",
+     "score": 0.4904
+    },
+    {
+     "user": "gonai",
+     "label": "fact",
+     "score": 0.792
+    },
+    {
+     "user": "mozukuyummy",
+     "label": "fact",
+     "score": 0.5823
+    },
+    {
+     "user": "kniphofia",
+     "label": "none",
+     "score": 0.6593
+    },
+    {
+     "user": "c_shiika",
+     "label": "fact",
+     "score": 0.5672
+    },
+    {
+     "user": "Lhankor_Mhy",
+     "label": "fact",
+     "score": 0.6077
+    },
+    {
+     "user": "Palantir",
+     "label": "fact",
+     "score": 0.6402
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261211092003",
+   "title": "こんなタイミングで劇パト２って凄いんだなと思わされる",
+   "bookmark_count": 52,
+   "bookmarked_at": "2026-12-11T00:20:52+00:00",
+   "first_seen": "2026-12-12T09:34:44.092597+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1183,
+     "fact": 0.8817
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0415,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261211031139",
+   "title": "国立国会図書館 個人送信サービス有名ラノベ作家10選（最近追加されたやつから）",
+   "bookmark_count": 54,
+   "bookmarked_at": "2026-12-10T22:58:23+00:00",
+   "first_seen": "2026-12-11T15:06:12.278211+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.2323,
+     "fact": 0.7677
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.04,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261210192210",
    "title": "スターリンの生涯を幼少期から順番に追ってみたんだけど、完全にダークファンタジーの魔王誕生譚なんだよな",
    "bookmark_count": 216,
