@@ -2,6 +2,185 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261212130710",
+   "title": "自衛隊OBらの「指摘訓練」によるリンチ死事件、 「連合赤軍みたいだな」と..",
+   "bookmark_count": 55,
+   "bookmarked_at": "2026-12-12T04:12:45+00:00",
+   "first_seen": "2026-12-12T09:34:44.092597+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.2058,
+     "fact": 0.7942
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.017,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261212124307",
+   "title": "いわゆるZ世代の税金を高齢者が食いつぶしてるみたいな話だけど",
+   "bookmark_count": 32,
+   "bookmarked_at": "2026-12-12T03:55:32+00:00",
+   "first_seen": "2026-12-13T04:26:28.888153+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0239,
+     "fact": 0.9761
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 13,
+   "comment_count": 19,
+   "gap": 0.02390000000000002,
+   "narrative": 0.5054,
+   "comments": [
+    {
+     "user": "ysksy",
+     "label": "fact",
+     "score": 0.4896
+    },
+    {
+     "user": "Lumin",
+     "label": "none",
+     "score": 0.7371
+    },
+    {
+     "user": "dot",
+     "label": "fact",
+     "score": 0.678
+    },
+    {
+     "user": "hogetax",
+     "label": "fact",
+     "score": 0.5291
+    },
+    {
+     "user": "mamezou_plus2",
+     "label": "fact",
+     "score": 0.6473
+    },
+    {
+     "user": "akahmys",
+     "label": "fact",
+     "score": 0.506
+    },
+    {
+     "user": "songe",
+     "label": "fact",
+     "score": 0.6417
+    },
+    {
+     "user": "corydalis",
+     "label": "fact",
+     "score": 0.5367
+    },
+    {
+     "user": "hdampty7",
+     "label": "fact",
+     "score": 0.6112
+    },
+    {
+     "user": "sssaiaiai",
+     "label": "none",
+     "score": 0.5787
+    },
+    {
+     "user": "aya_momo",
+     "label": "none",
+     "score": 0.6391
+    },
+    {
+     "user": "WildWideWeb",
+     "label": "none",
+     "score": 0.4934
+    },
+    {
+     "user": "brothert",
+     "label": "fact",
+     "score": 0.5196
+    },
+    {
+     "user": "natumeuashi",
+     "label": "fact",
+     "score": 0.6111
+    },
+    {
+     "user": "erya",
+     "label": "none",
+     "score": 0.7302
+    },
+    {
+     "user": "ugo_uozumi",
+     "label": "fact",
+     "score": 0.5659
+    },
+    {
+     "user": "himanaossan03",
+     "label": "fact",
+     "score": 0.5528
+    },
+    {
+     "user": "yujimi-daifuku-2222",
+     "label": "none",
+     "score": 0.5475
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.6705
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261212101256",
+   "title": "最近就職氷河期のやつらの怨嗟のこもったポスト流れてくるんだけど",
+   "bookmark_count": 189,
+   "bookmarked_at": "2026-12-12T01:13:12+00:00",
+   "first_seen": "2026-12-12T09:34:44.092597+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5909,
+     "fact": 0.4091
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0204,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261212092354",
+   "title": "結婚って「浮気すんな」という「契約」だよね？何も尊くないよな？",
+   "bookmark_count": 176,
+   "bookmarked_at": "2026-12-12T00:42:19+00:00",
+   "first_seen": "2026-12-13T04:26:28.888153+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.5173,
+     "fact": 0.4827
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0212,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261211180415",
    "title": "自衛隊の私的訓練の画像・・・・",
    "bookmark_count": 75,
