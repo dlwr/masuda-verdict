@@ -2,6 +2,255 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261213180441",
+   "title": "INM語録で綴る80年代アメリカ傭兵学校の思い出だゾ",
+   "bookmark_count": 125,
+   "bookmarked_at": "2026-12-13T09:13:54+00:00",
+   "first_seen": "2026-12-14T14:04:32.294172+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0905,
+     "fact": 0.9095
+    }
+   },
+   "crowd": {
+    "fiction": 0.29411764705882354,
+    "fact": 0.7058823529411765
+   },
+   "mentions": 17,
+   "comment_count": 34,
+   "gap": 0.20361764705882351,
+   "narrative": 0.9848,
+   "comments": [
+    {
+     "user": "lamellar3404",
+     "label": "none",
+     "score": 0.482
+    },
+    {
+     "user": "sds-page",
+     "label": "fiction",
+     "score": 0.5102
+    },
+    {
+     "user": "ripple_zzz",
+     "label": "none",
+     "score": 0.4475
+    },
+    {
+     "user": "inu-oji",
+     "label": "fact",
+     "score": 0.4455
+    },
+    {
+     "user": "ku-kai27",
+     "label": "fiction",
+     "score": 0.3802
+    },
+    {
+     "user": "shoh8",
+     "label": "none",
+     "score": 0.3471
+    },
+    {
+     "user": "eternal_beef",
+     "label": "none",
+     "score": 0.4374
+    },
+    {
+     "user": "natu3kan",
+     "label": "fact",
+     "score": 0.4465
+    },
+    {
+     "user": "nekonyantaro",
+     "label": "none",
+     "score": 0.5836
+    },
+    {
+     "user": "zuzumokusya",
+     "label": "none",
+     "score": 0.3973
+    },
+    {
+     "user": "Baybridge",
+     "label": "none",
+     "score": 0.4882
+    },
+    {
+     "user": "cinefuk",
+     "label": "fact",
+     "score": 0.5722
+    },
+    {
+     "user": "siriusarc7",
+     "label": "none",
+     "score": 0.5055
+    },
+    {
+     "user": "mska",
+     "label": "fact",
+     "score": 0.515
+    },
+    {
+     "user": "Cichla",
+     "label": "none",
+     "score": 0.5022
+    },
+    {
+     "user": "kenzy_n",
+     "label": "none",
+     "score": 0.5449
+    },
+    {
+     "user": "Re-KAm",
+     "label": "none",
+     "score": 0.6321
+    },
+    {
+     "user": "eagle2017",
+     "label": "none",
+     "score": 0.4585
+    },
+    {
+     "user": "airstation",
+     "label": "none",
+     "score": 0.4145
+    },
+    {
+     "user": "Iridium",
+     "label": "fact",
+     "score": 0.5292
+    },
+    {
+     "user": "mangabon",
+     "label": "fiction",
+     "score": 0.444
+    },
+    {
+     "user": "ChatNoirPoirot",
+     "label": "fact",
+     "score": 0.345
+    },
+    {
+     "user": "kei_mi",
+     "label": "fact",
+     "score": 0.5722
+    },
+    {
+     "user": "objectiveworker",
+     "label": "none",
+     "score": 0.4873
+    },
+    {
+     "user": "gogatsu26",
+     "label": "fact",
+     "score": 0.4561
+    },
+    {
+     "user": "gimonfu_usr",
+     "label": "none",
+     "score": 0.467
+    },
+    {
+     "user": "AKIMOTO",
+     "label": "none",
+     "score": 0.429
+    },
+    {
+     "user": "thirty206",
+     "label": "fiction",
+     "score": 0.6883
+    },
+    {
+     "user": "ultrabox",
+     "label": "fiction",
+     "score": 0.4843
+    },
+    {
+     "user": "plutonium",
+     "label": "fact",
+     "score": 0.4958
+    },
+    {
+     "user": "tsukumoya99",
+     "label": "none",
+     "score": 0.4444
+    },
+    {
+     "user": "harfshel1",
+     "label": "fact",
+     "score": 0.552
+    },
+    {
+     "user": "fettan",
+     "label": "fact",
+     "score": 0.5076
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.3832
+    }
+   ],
+   "suspicion": 0.14705882352941177
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261210223140",
+   "title": "良いアニソンと言えば「さぁ」だと思う",
+   "bookmark_count": 92,
+   "bookmarked_at": "2026-12-13T07:54:39+00:00",
+   "first_seen": "2026-12-14T14:04:32.294172+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.046,
+     "fact": 0.954
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.3645,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261213072319",
+   "title": "ロシアに逮捕された北海道新聞の記者だけど、ロシア側の意見が正しくね？",
+   "bookmark_count": 46,
+   "bookmarked_at": "2026-12-12T22:40:45+00:00",
+   "first_seen": "2026-12-13T04:26:28.888153+00:00",
+   "models": {},
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": null,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261213071558",
+   "title": "読んでた漫画のアニメも見る理由って何？",
+   "bookmark_count": 91,
+   "bookmarked_at": "2026-12-12T22:16:47+00:00",
+   "first_seen": "2026-12-13T04:26:28.888153+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0355,
+     "fact": 0.9645
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.2025,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261212235706",
    "title": "大御所声優、置鮎龍太郎に起きていること",
    "bookmark_count": 148,
@@ -18,6 +267,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0521,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261212232732",
+   "title": "ビジネスって、元々タダだった人間関係を壊して売り直してるだけでは",
+   "bookmark_count": 31,
+   "bookmarked_at": "2026-12-12T14:37:16+00:00",
+   "first_seen": "2026-12-14T14:04:32.294172+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0238,
+     "fact": 0.9762
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.1653,
    "comments": [],
    "suspicion": null
   },
