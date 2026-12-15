@@ -2,6 +2,175 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261214182631",
+   "title": "使い捨て食器に慣れすぎた人間の末路",
+   "bookmark_count": 221,
+   "bookmarked_at": "2026-12-14T09:31:48+00:00",
+   "first_seen": "2026-12-15T13:56:18.653131+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1299,
+     "fact": 0.8701
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0473,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261214050824",
+   "title": "女だから自衛隊辞めた",
+   "bookmark_count": 36,
+   "bookmarked_at": "2026-12-13T22:36:27+00:00",
+   "first_seen": "2026-12-15T13:56:18.653131+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0282,
+     "fact": 0.9718
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 11,
+   "comment_count": 17,
+   "gap": 0.028200000000000003,
+   "narrative": 0.9566,
+   "comments": [
+    {
+     "user": "teroterm",
+     "label": "fact",
+     "score": 0.5468
+    },
+    {
+     "user": "kaitoster",
+     "label": "fact",
+     "score": 0.6244
+    },
+    {
+     "user": "rci",
+     "label": "none",
+     "score": 0.5313
+    },
+    {
+     "user": "henoheno7871",
+     "label": "none",
+     "score": 0.484
+    },
+    {
+     "user": "movesinthefield",
+     "label": "fact",
+     "score": 0.7902
+    },
+    {
+     "user": "mia_pia_tia_dia",
+     "label": "fact",
+     "score": 0.6472
+    },
+    {
+     "user": "osakana110",
+     "label": "fact",
+     "score": 0.6207
+    },
+    {
+     "user": "kaionji",
+     "label": "none",
+     "score": 0.6352
+    },
+    {
+     "user": "MofuTail",
+     "label": "none",
+     "score": 0.5108
+    },
+    {
+     "user": "fusanosuke_n",
+     "label": "fact",
+     "score": 0.6844
+    },
+    {
+     "user": "perfectspell",
+     "label": "none",
+     "score": 0.5167
+    },
+    {
+     "user": "kamiokando",
+     "label": "fact",
+     "score": 0.6407
+    },
+    {
+     "user": "yajicco",
+     "label": "fact",
+     "score": 0.5134
+    },
+    {
+     "user": "cinq_na",
+     "label": "fact",
+     "score": 0.6614
+    },
+    {
+     "user": "hkdn",
+     "label": "fact",
+     "score": 0.5813
+    },
+    {
+     "user": "yamamototarou46542",
+     "label": "fact",
+     "score": 0.6164
+    },
+    {
+     "user": "maturi",
+     "label": "none",
+     "score": 0.6113
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261214061634",
+   "title": "バキバキ童貞ことぐんぴぃさん、弱者男性だったらしい",
+   "bookmark_count": 62,
+   "bookmarked_at": "2026-12-13T21:25:03+00:00",
+   "first_seen": "2026-12-14T14:04:32.294172+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.6462,
+     "fact": 0.3538
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0664,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261213224752",
+   "title": "死ぬまでにやりたい人がやればいいインディーゲーム20選",
+   "bookmark_count": 39,
+   "bookmarked_at": "2026-12-13T13:48:31+00:00",
+   "first_seen": "2026-12-15T13:56:18.653131+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0834,
+     "fact": 0.9166
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0459,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261213180441",
    "title": "INM語録で綴る80年代アメリカ傭兵学校の思い出だゾ",
    "bookmark_count": 125,
