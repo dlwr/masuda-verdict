@@ -1325,6 +1325,26 @@
    "suspicion": null
   },
   {
+   "url": "https://anond.hatelabo.jp/20261216194815",
+   "title": "SEOは死んだ",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-16T11:06:09+00:00",
+   "first_seen": "2026-12-18T21:59:01.802388+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.2195,
+     "fact": 0.7805
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0285,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261216111325",
    "title": "「洋食」の起源捏造",
    "bookmark_count": 31,
@@ -1341,6 +1361,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0201,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261216062158",
+   "title": "やはりはてな村の著作権の概念は狂っている",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-15T22:00:56+00:00",
+   "first_seen": "2026-12-18T21:59:01.802388+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1776,
+     "fact": 0.8224
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.016,
    "comments": [],
    "suspicion": null
   },
