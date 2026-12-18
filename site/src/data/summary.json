@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261217084606",
+   "title": "【悲報】辺野古遺族のnoteを大喜びでブクマする人達、なぜか自衛隊リンチ隠蔽事件のニュースはスルー",
+   "bookmark_count": 34,
+   "bookmarked_at": "2026-12-17T00:11:39+00:00",
+   "first_seen": "2026-12-17T05:52:20.300070+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.4119,
+     "fact": 0.5881
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0151,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261216220902",
    "title": "プーチン治世の来し方行く末　",
    "bookmark_count": 94,
@@ -18,6 +38,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0125,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261216111325",
+   "title": "「洋食」の起源捏造",
+   "bookmark_count": 31,
+   "bookmarked_at": "2026-12-16T02:14:49+00:00",
+   "first_seen": "2026-12-18T05:23:10.693262+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1527,
+     "fact": 0.8473
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0201,
    "comments": [],
    "suspicion": null
   },
