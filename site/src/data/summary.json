@@ -2,6 +2,46 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261218014115",
+   "title": "【速報】ロシアでは最富裕層の0.01%が個人資産の約22%を保有している",
+   "bookmark_count": 54,
+   "bookmarked_at": "2026-12-17T16:46:51+00:00",
+   "first_seen": "2026-12-19T05:12:28.601979+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3042,
+     "fact": 0.6958
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0138,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261205023035",
+   "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+   "bookmark_count": 234,
+   "bookmarked_at": "2026-12-17T13:18:03+00:00",
+   "first_seen": "2026-12-19T05:12:28.601979+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0723,
+     "fact": 0.9277
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0361,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261217203138",
    "title": "40年前の性被害でPTSDを負った女性への誹謗中傷があまりにも多い",
    "bookmark_count": 88,
@@ -1341,6 +1381,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0285,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261216115137",
+   "title": "けっきょく多くの女性は「合意的モラハラ」を好むんじゃないか、と思って..",
+   "bookmark_count": 85,
+   "bookmarked_at": "2026-12-16T02:52:52+00:00",
+   "first_seen": "2026-12-19T05:12:28.601979+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.3225,
+     "fact": 0.6775
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0281,
    "comments": [],
    "suspicion": null
   },
