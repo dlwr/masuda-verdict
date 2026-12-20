@@ -2,6 +2,125 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261219180707",
+   "title": "ChatGPT 6.3Astraにはてブのコメントを全部読ませて、はてブ民に何か言いたいことはないか聞いてみた",
+   "bookmark_count": 38,
+   "bookmarked_at": "2026-12-19T09:15:41+00:00",
+   "first_seen": "2026-12-20T12:16:26.602315+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1216,
+     "fact": 0.8784
+    }
+   },
+   "crowd": {
+    "fiction": 0.0,
+    "fact": 1.0
+   },
+   "mentions": 5,
+   "comment_count": 19,
+   "gap": 0.12160000000000001,
+   "narrative": 0.7591,
+   "comments": [
+    {
+     "user": "monacal",
+     "label": "fact",
+     "score": 0.781
+    },
+    {
+     "user": "nori__3",
+     "label": "none",
+     "score": 0.5518
+    },
+    {
+     "user": "typographicalerror",
+     "label": "none",
+     "score": 0.5468
+    },
+    {
+     "user": "meganeya3",
+     "label": "none",
+     "score": 0.5176
+    },
+    {
+     "user": "mirakux",
+     "label": "none",
+     "score": 0.511
+    },
+    {
+     "user": "brusky",
+     "label": "none",
+     "score": 0.5513
+    },
+    {
+     "user": "aarx",
+     "label": "none",
+     "score": 0.5592
+    },
+    {
+     "user": "yarumato",
+     "label": "none",
+     "score": 0.5441
+    },
+    {
+     "user": "T-anal",
+     "label": "none",
+     "score": 0.5418
+    },
+    {
+     "user": "udofukui",
+     "label": "fact",
+     "score": 0.4889
+    },
+    {
+     "user": "otihateten3510",
+     "label": "none",
+     "score": 0.5888
+    },
+    {
+     "user": "Domino-R",
+     "label": "none",
+     "score": 0.6022
+    },
+    {
+     "user": "luege_traum",
+     "label": "none",
+     "score": 0.5979
+    },
+    {
+     "user": "xorzx",
+     "label": "none",
+     "score": 0.6277
+    },
+    {
+     "user": "kotetsu306",
+     "label": "none",
+     "score": 0.566
+    },
+    {
+     "user": "hunglysheep1",
+     "label": "fact",
+     "score": 0.5543
+    },
+    {
+     "user": "maturi",
+     "label": "none",
+     "score": 0.7145
+    },
+    {
+     "user": "n_pikarin7",
+     "label": "fact",
+     "score": 0.5112
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.4929
+    }
+   ],
+   "suspicion": 0.0
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261218223020",
    "title": "ドゥームズデイが映画VIVANTと同レベルだった",
    "bookmark_count": 91,
@@ -18,6 +137,26 @@
    "comment_count": 0,
    "gap": null,
    "narrative": 0.0565,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261218153904",
+   "title": "最近の円安見てて思うんやが、ワイ、アメリカ人なんやけど、日本って国として結構終わってへんか？",
+   "bookmark_count": 142,
+   "bookmarked_at": "2026-12-18T06:47:54+00:00",
+   "first_seen": "2026-12-20T12:16:26.602315+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.6808,
+     "fact": 0.3192
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0293,
    "comments": [],
    "suspicion": null
   },
