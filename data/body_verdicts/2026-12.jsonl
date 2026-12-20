@@ -104,3 +104,4 @@
 {"url": "https://anond.hatelabo.jp/20261218223020", "model": "clef", "probs": {"fiction": 0.0252, "fact": 0.9748}}
 {"url": "https://anond.hatelabo.jp/20261219180707", "model": "clef", "probs": {"fiction": 0.1216, "fact": 0.8784}}
 {"url": "https://anond.hatelabo.jp/20261218153904", "model": "clef", "probs": {"fiction": 0.6808, "fact": 0.3192}}
+{"url": "https://anond.hatelabo.jp/20261219225829", "model": "clef", "probs": {"fiction": 0.0216, "fact": 0.9784}}
