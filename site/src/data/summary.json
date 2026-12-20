@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261218223020",
+   "title": "ドゥームズデイが映画VIVANTと同レベルだった",
+   "bookmark_count": 91,
+   "bookmarked_at": "2026-12-18T13:49:41+00:00",
+   "first_seen": "2026-12-20T05:00:08.162300+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0252,
+     "fact": 0.9748
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0565,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261218014115",
    "title": "【速報】ロシアでは最富裕層の0.01%が個人資産の約22%を保有している",
    "bookmark_count": 54,
