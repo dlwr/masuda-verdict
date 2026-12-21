@@ -2,6 +2,370 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261220123432",
+   "title": "節約のため毎日、鯛めしとアラ汁を食べている",
+   "bookmark_count": 53,
+   "bookmarked_at": "2026-12-20T03:53:03+00:00",
+   "first_seen": "2026-12-20T12:16:26.602315+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0453,
+     "fact": 0.9547
+    }
+   },
+   "crowd": {
+    "fiction": 0.043478260869565216,
+    "fact": 0.9565217391304348
+   },
+   "mentions": 46,
+   "comment_count": 60,
+   "gap": 0.0018217391304348012,
+   "narrative": 0.9132,
+   "comments": [
+    {
+     "user": "SndOp",
+     "label": "fact",
+     "score": 0.5893
+    },
+    {
+     "user": "sunamandala",
+     "label": "fact",
+     "score": 0.788
+    },
+    {
+     "user": "honeybe",
+     "label": "fact",
+     "score": 0.5202
+    },
+    {
+     "user": "sds-page",
+     "label": "none",
+     "score": 0.439
+    },
+    {
+     "user": "bunkakeihack",
+     "label": "fact",
+     "score": 0.4102
+    },
+    {
+     "user": "y-mat2006",
+     "label": "fact",
+     "score": 0.625
+    },
+    {
+     "user": "osakana110",
+     "label": "fact",
+     "score": 0.4742
+    },
+    {
+     "user": "strange",
+     "label": "fact",
+     "score": 0.6827
+    },
+    {
+     "user": "eroyama",
+     "label": "fact",
+     "score": 0.5008
+    },
+    {
+     "user": "ite",
+     "label": "fact",
+     "score": 0.6977
+    },
+    {
+     "user": "summoned",
+     "label": "fact",
+     "score": 0.6047
+    },
+    {
+     "user": "perfectspell",
+     "label": "none",
+     "score": 0.4919
+    },
+    {
+     "user": "Ottilie",
+     "label": "fact",
+     "score": 0.6329
+    },
+    {
+     "user": "narayuni",
+     "label": "fiction",
+     "score": 0.3512
+    },
+    {
+     "user": "shiro-coumarin",
+     "label": "fact",
+     "score": 0.6183
+    },
+    {
+     "user": "ukawasaki",
+     "label": "none",
+     "score": 0.3467
+    },
+    {
+     "user": "adsty",
+     "label": "none",
+     "score": 0.4471
+    },
+    {
+     "user": "colic_ppp",
+     "label": "fiction",
+     "score": 0.3713
+    },
+    {
+     "user": "y-pak",
+     "label": "fact",
+     "score": 0.4146
+    },
+    {
+     "user": "jeeraa",
+     "label": "none",
+     "score": 0.587
+    },
+    {
+     "user": "bml",
+     "label": "none",
+     "score": 0.4213
+    },
+    {
+     "user": "ublftbo",
+     "label": "fact",
+     "score": 0.4988
+    },
+    {
+     "user": "yamadadadada2",
+     "label": "fact",
+     "score": 0.4701
+    },
+    {
+     "user": "minboo",
+     "label": "fact",
+     "score": 0.6558
+    },
+    {
+     "user": "byaa0001",
+     "label": "none",
+     "score": 0.4368
+    },
+    {
+     "user": "inks",
+     "label": "none",
+     "score": 0.4034
+    },
+    {
+     "user": "pronakamurapppd",
+     "label": "fact",
+     "score": 0.4599
+    },
+    {
+     "user": "somaria3",
+     "label": "fact",
+     "score": 0.5
+    },
+    {
+     "user": "hobbling",
+     "label": "fact",
+     "score": 0.4714
+    },
+    {
+     "user": "zkq",
+     "label": "fact",
+     "score": 0.6151
+    },
+    {
+     "user": "kukky",
+     "label": "fact",
+     "score": 0.5834
+    },
+    {
+     "user": "cinq_na",
+     "label": "fact",
+     "score": 0.5491
+    },
+    {
+     "user": "mujisoshina",
+     "label": "fact",
+     "score": 0.6707
+    },
+    {
+     "user": "technocutzero",
+     "label": "fact",
+     "score": 0.452
+    },
+    {
+     "user": "daidokoro52",
+     "label": "none",
+     "score": 0.4887
+    },
+    {
+     "user": "disfordoraemon",
+     "label": "fact",
+     "score": 0.648
+    },
+    {
+     "user": "ghr1130",
+     "label": "fact",
+     "score": 0.768
+    },
+    {
+     "user": "differential",
+     "label": "fact",
+     "score": 0.6529
+    },
+    {
+     "user": "richest21",
+     "label": "fact",
+     "score": 0.5861
+    },
+    {
+     "user": "ssssschang",
+     "label": "none",
+     "score": 0.4445
+    },
+    {
+     "user": "hhungry",
+     "label": "none",
+     "score": 0.4426
+    },
+    {
+     "user": "lont_in",
+     "label": "fact",
+     "score": 0.4499
+    },
+    {
+     "user": "tanakamak",
+     "label": "none",
+     "score": 0.4242
+    },
+    {
+     "user": "turanukimaru",
+     "label": "fact",
+     "score": 0.5006
+    },
+    {
+     "user": "nori__3",
+     "label": "none",
+     "score": 0.4322
+    },
+    {
+     "user": "ET777",
+     "label": "fact",
+     "score": 0.5164
+    },
+    {
+     "user": "PikaCycling",
+     "label": "fact",
+     "score": 0.5618
+    },
+    {
+     "user": "gui1",
+     "label": "none",
+     "score": 0.4605
+    },
+    {
+     "user": "ustam",
+     "label": "fact",
+     "score": 0.6606
+    },
+    {
+     "user": "kenzy_n",
+     "label": "fact",
+     "score": 0.5243
+    },
+    {
+     "user": "media56a",
+     "label": "fact",
+     "score": 0.4874
+    },
+    {
+     "user": "ur0j11",
+     "label": "fact",
+     "score": 0.5192
+    },
+    {
+     "user": "tyhe",
+     "label": "fact",
+     "score": 0.5484
+    },
+    {
+     "user": "smicho",
+     "label": "fact",
+     "score": 0.4637
+    },
+    {
+     "user": "cinefuk",
+     "label": "fact",
+     "score": 0.6766
+    },
+    {
+     "user": "poko78",
+     "label": "fact",
+     "score": 0.6649
+    },
+    {
+     "user": "koroha-a",
+     "label": "fact",
+     "score": 0.4829
+    },
+    {
+     "user": "sevenspice",
+     "label": "fact",
+     "score": 0.4633
+    },
+    {
+     "user": "anmin7",
+     "label": "fact",
+     "score": 0.5787
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.5021
+    }
+   ],
+   "suspicion": 0.03333333333333333
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261220113035",
+   "title": "戦争になったら推し活できないぞ！という謎の脅し",
+   "bookmark_count": 46,
+   "bookmarked_at": "2026-12-20T02:31:47+00:00",
+   "first_seen": "2026-12-20T12:16:26.602315+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.2177,
+     "fact": 0.7823
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0229,
+   "comments": [],
+   "suspicion": null
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261220092753",
+   "title": "好きな人と付き合うって実際どんな感じなんだろう",
+   "bookmark_count": 177,
+   "bookmarked_at": "2026-12-20T00:28:48+00:00",
+   "first_seen": "2026-12-21T05:40:28.933099+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1252,
+     "fact": 0.8748
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.3936,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261219225829",
    "title": "デモ参加者の感想が宗教ハマってる奴の感想と同じで怖い",
    "bookmark_count": 33,
