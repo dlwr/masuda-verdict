@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261220195654",
+   "title": "麻枝准、呪いと解呪をめぐって",
+   "bookmark_count": 35,
+   "bookmarked_at": "2026-12-20T10:58:53+00:00",
+   "first_seen": "2026-12-20T17:22:41.040779+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0297,
+     "fact": 0.9703
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0687,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261220123432",
    "title": "節約のため毎日、鯛めしとアラ汁を食べている",
    "bookmark_count": 53,
