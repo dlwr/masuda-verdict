@@ -2,6 +2,26 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261221061621",
+   "title": "日本抜きで発展する日本のアイドル文化",
+   "bookmark_count": 188,
+   "bookmarked_at": "2026-12-20T21:16:59+00:00",
+   "first_seen": "2026-12-21T05:40:28.933099+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.1607,
+     "fact": 0.8393
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.0243,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261220195654",
    "title": "麻枝准、呪いと解呪をめぐって",
    "bookmark_count": 35,
@@ -344,6 +364,97 @@
     }
    ],
    "suspicion": 0.03333333333333333
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261220023835",
+   "title": "自分はアスペ傾向ある方だと思うけど、それでも外国人と話してて、日本人..",
+   "bookmark_count": 31,
+   "bookmarked_at": "2026-12-20T03:16:47+00:00",
+   "first_seen": "2026-12-22T00:35:50.216431+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0135,
+     "fact": 0.9865
+    }
+   },
+   "crowd": null,
+   "mentions": 2,
+   "comment_count": 14,
+   "gap": null,
+   "narrative": 0.7167,
+   "comments": [
+    {
+     "user": "solaris_almagest",
+     "label": "none",
+     "score": 0.7894
+    },
+    {
+     "user": "m-kawato",
+     "label": "none",
+     "score": 0.6454
+    },
+    {
+     "user": "behuckleberry02",
+     "label": "none",
+     "score": 0.6916
+    },
+    {
+     "user": "xlc",
+     "label": "none",
+     "score": 0.7495
+    },
+    {
+     "user": "marilyn-yasu",
+     "label": "none",
+     "score": 0.5217
+    },
+    {
+     "user": "takahire_hatene",
+     "label": "none",
+     "score": 0.6164
+    },
+    {
+     "user": "toaruR",
+     "label": "none",
+     "score": 0.7041
+    },
+    {
+     "user": "kkobayashi",
+     "label": "none",
+     "score": 0.6648
+    },
+    {
+     "user": "fpbon",
+     "label": "none",
+     "score": 0.5187
+    },
+    {
+     "user": "somaria3",
+     "label": "none",
+     "score": 0.7141
+    },
+    {
+     "user": "sotonohitokun",
+     "label": "fact",
+     "score": 0.5052
+    },
+    {
+     "user": "tk_musik",
+     "label": "none",
+     "score": 0.6531
+    },
+    {
+     "user": "ugo_uozumi",
+     "label": "fact",
+     "score": 0.6457
+    },
+    {
+     "user": "botayuki",
+     "label": "none",
+     "score": 0.6427
+    }
+   ],
+   "suspicion": 0.0
   },
   {
    "url": "https://anond.hatelabo.jp/20261220113035",

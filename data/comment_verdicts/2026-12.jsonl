@@ -2665,3 +2665,17 @@
 {"url": "https://anond.hatelabo.jp/20261220123432", "user": "sevenspice", "timestamp": "2026/12/20 18:18", "model": "clef", "probs": {"fiction": 0.1205, "fact": 0.4633, "none": 0.4162}}
 {"url": "https://anond.hatelabo.jp/20261220123432", "user": "anmin7", "timestamp": "2026/12/20 13:17", "model": "clef", "probs": {"fiction": 0.1656, "fact": 0.5787, "none": 0.2557}}
 {"url": "https://anond.hatelabo.jp/20261220123432", "user": "nguyen-oi", "timestamp": "2026/12/20 12:53", "model": "clef", "probs": {"fiction": 0.2263, "fact": 0.5021, "none": 0.2716}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "solaris_almagest", "timestamp": "2026/12/22 09:20", "model": "clef", "probs": {"fiction": 0.0501, "fact": 0.1605, "none": 0.7894}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "m-kawato", "timestamp": "2026/12/21 14:12", "model": "clef", "probs": {"fiction": 0.1173, "fact": 0.2373, "none": 0.6454}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "behuckleberry02", "timestamp": "2026/12/21 13:52", "model": "clef", "probs": {"fiction": 0.054, "fact": 0.2544, "none": 0.6916}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "xlc", "timestamp": "2026/12/21 11:12", "model": "clef", "probs": {"fiction": 0.043, "fact": 0.2075, "none": 0.7495}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "marilyn-yasu", "timestamp": "2026/12/21 10:55", "model": "clef", "probs": {"fiction": 0.0354, "fact": 0.4429, "none": 0.5217}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "takahire_hatene", "timestamp": "2026/12/21 10:55", "model": "clef", "probs": {"fiction": 0.0331, "fact": 0.3505, "none": 0.6164}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "toaruR", "timestamp": "2026/12/21 10:37", "model": "clef", "probs": {"fiction": 0.0326, "fact": 0.2633, "none": 0.7041}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "kkobayashi", "timestamp": "2026/12/21 10:15", "model": "clef", "probs": {"fiction": 0.0426, "fact": 0.2926, "none": 0.6648}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "fpbon", "timestamp": "2026/12/21 10:04", "model": "clef", "probs": {"fiction": 0.0883, "fact": 0.393, "none": 0.5187}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "somaria3", "timestamp": "2026/12/21 02:16", "model": "clef", "probs": {"fiction": 0.1301, "fact": 0.1558, "none": 0.7141}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "sotonohitokun", "timestamp": "2026/12/21 01:26", "model": "clef", "probs": {"fiction": 0.0286, "fact": 0.5052, "none": 0.4662}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "tk_musik", "timestamp": "2026/12/21 01:12", "model": "clef", "probs": {"fiction": 0.0524, "fact": 0.2945, "none": 0.6531}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "ugo_uozumi", "timestamp": "2026/12/21 01:01", "model": "clef", "probs": {"fiction": 0.0429, "fact": 0.6457, "none": 0.3114}}
+{"url": "https://anond.hatelabo.jp/20261220023835", "user": "botayuki", "timestamp": "2026/12/21 00:18", "model": "clef", "probs": {"fiction": 0.0362, "fact": 0.3211, "none": 0.6427}}
