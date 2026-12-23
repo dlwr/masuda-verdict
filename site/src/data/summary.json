@@ -2,6 +2,120 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261222120330",
+   "title": "Z世代進化しすぎやろ",
+   "bookmark_count": 30,
+   "bookmarked_at": "2026-12-22T03:44:12+00:00",
+   "first_seen": "2026-12-22T23:06:42.550956+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0677,
+     "fact": 0.9323
+    }
+   },
+   "crowd": {
+    "fiction": 0.25,
+    "fact": 0.75
+   },
+   "mentions": 4,
+   "comment_count": 18,
+   "gap": 0.18230000000000002,
+   "narrative": 0.8239,
+   "comments": [
+    {
+     "user": "or6",
+     "label": "none",
+     "score": 0.5137
+    },
+    {
+     "user": "ugo_uozumi",
+     "label": "none",
+     "score": 0.5501
+    },
+    {
+     "user": "threetea0407",
+     "label": "none",
+     "score": 0.6022
+    },
+    {
+     "user": "T-anal",
+     "label": "none",
+     "score": 0.5056
+    },
+    {
+     "user": "FUJIMINO_OJYOU",
+     "label": "fact",
+     "score": 0.7099
+    },
+    {
+     "user": "asitanoyamasita",
+     "label": "none",
+     "score": 0.5401
+    },
+    {
+     "user": "take-it",
+     "label": "none",
+     "score": 0.7168
+    },
+    {
+     "user": "Goldenduck",
+     "label": "fact",
+     "score": 0.5292
+    },
+    {
+     "user": "borrower6074",
+     "label": "none",
+     "score": 0.4989
+    },
+    {
+     "user": "kenzy_n",
+     "label": "none",
+     "score": 0.5758
+    },
+    {
+     "user": "buriburiuntitti",
+     "label": "none",
+     "score": 0.5767
+    },
+    {
+     "user": "yamamototarou46542",
+     "label": "fiction",
+     "score": 0.5987
+    },
+    {
+     "user": "garaxyz",
+     "label": "none",
+     "score": 0.556
+    },
+    {
+     "user": "taxman_1972",
+     "label": "none",
+     "score": 0.4821
+    },
+    {
+     "user": "mutinomuti",
+     "label": "none",
+     "score": 0.6345
+    },
+    {
+     "user": "rogertroutman",
+     "label": "fact",
+     "score": 0.5196
+    },
+    {
+     "user": "differential",
+     "label": "none",
+     "score": 0.6424
+    },
+    {
+     "user": "Akech_ergo",
+     "label": "none",
+     "score": 0.6543
+    }
+   ],
+   "suspicion": 0.05555555555555555
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261221145035",
    "title": "「日本のマクロ経済政策は驚くほど成功している｜八月革命 」は驚くほど分析が雑である",
    "bookmark_count": 46,
