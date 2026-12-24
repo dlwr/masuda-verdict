@@ -2,6 +2,190 @@
  "primary_model": "clef",
  "entries": [
   {
+   "url": "https://anond.hatelabo.jp/20261223124612",
+   "title": "交通事故の思い出（追記した）",
+   "bookmark_count": 55,
+   "bookmarked_at": "2026-12-23T04:00:00+00:00",
+   "first_seen": "2026-12-24T06:04:30.322023+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.0243,
+     "fact": 0.9757
+    }
+   },
+   "crowd": {
+    "fiction": 0.038461538461538464,
+    "fact": 0.9615384615384616
+   },
+   "mentions": 26,
+   "comment_count": 28,
+   "gap": 0.014161538461538456,
+   "narrative": 0.9886,
+   "comments": [
+    {
+     "user": "sunamandala",
+     "label": "fact",
+     "score": 0.7787
+    },
+    {
+     "user": "metroq",
+     "label": "fact",
+     "score": 0.5875
+    },
+    {
+     "user": "ikura_chan",
+     "label": "none",
+     "score": 0.5027
+    },
+    {
+     "user": "beejaga",
+     "label": "fact",
+     "score": 0.8163
+    },
+    {
+     "user": "nowa_s",
+     "label": "fact",
+     "score": 0.8465
+    },
+    {
+     "user": "manimoto",
+     "label": "fact",
+     "score": 0.6973
+    },
+    {
+     "user": "kakaku01",
+     "label": "fact",
+     "score": 0.7831
+    },
+    {
+     "user": "motch1cm",
+     "label": "fact",
+     "score": 0.8914
+    },
+    {
+     "user": "shinkansen_nagasaki",
+     "label": "fact",
+     "score": 0.5658
+    },
+    {
+     "user": "dollarss",
+     "label": "fact",
+     "score": 0.5697
+    },
+    {
+     "user": "Baybridge",
+     "label": "none",
+     "score": 0.5315
+    },
+    {
+     "user": "suien42",
+     "label": "fact",
+     "score": 0.8605
+    },
+    {
+     "user": "narukami",
+     "label": "fact",
+     "score": 0.9019
+    },
+    {
+     "user": "o_mega",
+     "label": "fact",
+     "score": 0.6862
+    },
+    {
+     "user": "sextremely",
+     "label": "fact",
+     "score": 0.8355
+    },
+    {
+     "user": "snobsnog",
+     "label": "fact",
+     "score": 0.8686
+    },
+    {
+     "user": "peperon_brain",
+     "label": "fact",
+     "score": 0.8728
+    },
+    {
+     "user": "satoshinbo",
+     "label": "fact",
+     "score": 0.7727
+    },
+    {
+     "user": "u_eichi",
+     "label": "fact",
+     "score": 0.7997
+    },
+    {
+     "user": "popotown",
+     "label": "fact",
+     "score": 0.8705
+    },
+    {
+     "user": "ani11",
+     "label": "fact",
+     "score": 0.7259
+    },
+    {
+     "user": "wdnsdy",
+     "label": "fact",
+     "score": 0.7548
+    },
+    {
+     "user": "pandaman47",
+     "label": "fiction",
+     "score": 0.5341
+    },
+    {
+     "user": "jibeta0111",
+     "label": "fact",
+     "score": 0.7308
+    },
+    {
+     "user": "Buchicat",
+     "label": "fact",
+     "score": 0.7069
+    },
+    {
+     "user": "sds-page",
+     "label": "fact",
+     "score": 0.4346
+    },
+    {
+     "user": "Akech_ergo",
+     "label": "fact",
+     "score": 0.7619
+    },
+    {
+     "user": "nguyen-oi",
+     "label": "fact",
+     "score": 0.4184
+    }
+   ],
+   "suspicion": 0.03571428571428571
+  },
+  {
+   "url": "https://anond.hatelabo.jp/20261222190248",
+   "title": "マジやばいこの国",
+   "bookmark_count": 79,
+   "bookmarked_at": "2026-12-22T10:03:53+00:00",
+   "first_seen": "2026-12-24T06:04:30.322023+00:00",
+   "models": {
+    "clef": {
+     "fiction": 0.6418,
+     "fact": 0.3582
+    }
+   },
+   "crowd": null,
+   "mentions": 0,
+   "comment_count": 0,
+   "gap": null,
+   "narrative": 0.2905,
+   "comments": [],
+   "suspicion": null
+  },
+  {
    "url": "https://anond.hatelabo.jp/20261222120330",
    "title": "Z世代進化しすぎやろ",
    "bookmark_count": 30,
